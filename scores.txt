@@ -1,0 +1,14 @@
+Rimsha,TIE
+Ayesha,LOSS
+aneeqa,TIE
+aneeqa,LOSS
+Noor,LOSS
+noor,LOSS
+Ayesha,LOSS
+Laiba,TIE
+Ali,TIE
+rimsha,TIE
+rimsha,TIE
+Adil,TIE
+Adil,LOSS
+Adil,TIE
